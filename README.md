@@ -43,21 +43,18 @@ Explored the cleaned dataset to answer questions such as:
 - Google followed with 12,000 layoffs.
 - Meta recorded 11,000 layoffs.
 
-![Top Companies](Images/01-top-companies.png)
 
 ### Industry Analysis
 - Consumer industry recorded the highest layoffs with 45,182.
 - Retail followed with 43,613.
 - Other and Transportation were also among the most affected industries.
 
-![Industry Analysis](Images/02-industry-analysis.png)
 
 ### Country Analysis
 - United States recorded the highest layoffs with 256,559.
 - India ranked second with 35,993.
 - Netherlands followed with 17,720.
 
-![Country Analysis](Images/03-country-analysis.png)
 
 ### Yearly Trends
 - 2022 recorded the highest layoffs with 160,661.
@@ -65,14 +62,12 @@ Explored the cleaned dataset to answer questions such as:
 - 2020 recorded 80,998 layoffs.
 - 2021 recorded 15,823 layoffs.
 
-![Yearly Trends](Images/04-yearly-trends.png)
 
 ### Monthly and Rolling Total Analysis
 - January 2023 recorded the highest monthly layoffs with 84,714.
 - November 2022 also showed a significant increase with 53,451 layoffs.
 - The cumulative layoffs reached 383,159 by March 2023.
 
-![Monthly Rolling Total](Images/05-monthly-rolling-total.png)
 
 ### Top 5 Companies Per Year
 Used `DENSE_RANK()` with CTEs to identify the five companies with the highest layoffs in each year.
@@ -81,8 +76,6 @@ Used `DENSE_RANK()` with CTEs to identify the five companies with the highest la
 - Bytedance ranked first in 2021.
 - Meta ranked first in 2022.
 - Google ranked first in 2023.
-
-![Top Companies Per Year](Images/06-top-companies-per-year.png)
 
 ## SQL Concepts Practiced
 - Data Cleaning and Standardization
@@ -105,13 +98,13 @@ Layoffs-Data-Analysis-MySQL/
 │   ├── Layoffs-Data-Cleaning.sql
 │   └── Layoffs-EDA.sql
 │
-└── Images/
-    ├── 01-top-companies.png
-    ├── 02-industry-analysis.png
-    ├── 03-country-analysis.png
-    ├── 04-yearly-trends.png
-    ├── 05-monthly-rolling-total.png
-    └── 06-top-companies-per-year.png
+└──   Results/
+    ├── company-Analysis.csv
+    ├── industry-analysis.csv
+    ├── country-analysis.csv
+    ├── yearly-trends.csv
+    ├── monthly-rolling-total.csv
+    └── top-10-companies-per-year.csv
 ```
 
 ## Dataset Source
